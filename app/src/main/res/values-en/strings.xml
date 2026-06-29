@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Class Attendance System</string>
+
+    <!-- Navigation -->
+    <string name="nav_roll_call">Roll Call</string>
+    <string name="nav_class_mgmt">Classes</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Screen Titles -->
+    <string name="screen_title_roll_call">Random Roll Call</string>
+    <string name="screen_title_class_mgmt">Class Management</string>
+    <string name="screen_title_settings">Settings</string>
+
+    <!-- Class Management -->
+    <string name="class_mgmt_new_class_title">New Class</string>
+    <string name="class_mgmt_edit_class_title">Edit Class Name</string>
+    <string name="class_mgmt_delete_class_title">Delete Class</string>
+    <string name="class_mgmt_class_name_label">Class Name</string>
+    <string name="class_mgmt_empty_message">No classes yet.\nTap + to create one.</string>
+    <string name="class_mgmt_edit_list_title">Edit Student List - %s</string>
+    <string name="class_mgmt_input_placeholder">One student name per line</string>
+    <string name="class_mgmt_student_list_label">Student List</string>
+    <string name="class_mgmt_total_label">Total: %d</string>
+    <string name="class_mgmt_student_count">%d students</string>
+    <string name="class_mgmt_save">Save</string>
+    <string name="class_mgmt_fab_desc">New Class</string>
+    <string name="class_mgmt_edit_desc">Edit</string>
+    <string name="class_mgmt_delete_desc">Delete</string>
+    <string name="class_mgmt_delete_message">Delete \"%s\"?\nAll student records in this class will be lost.</string>
+    <string name="class_mgmt_roll_call_navigate">No class selected.\nGo to Classes to create one.</string>
+
+    <!-- Roll Call -->
+    <string name="roll_call_switch_class">Switch Class</string>
+    <string name="roll_call_people_count">%d people</string>
+    <string name="roll_call_view_students">View Student List</string>
+    <string name="roll_call_pick_hint">Pick count</string>
+    <string name="roll_call_start">Start</string>
+    <string name="roll_call_stop">Stop</string>
+    <string name="roll_call_waiting">Tap Start to roll</string>
+    <string name="roll_call_preparing">Ready</string>
+    <string name="roll_call_recent_records">%1$s - Recent Records:</string>
+    <string name="roll_call_no_history">No records yet</string>
+    <string name="roll_call_clear_history">Clear History</string>
+    <string name="roll_call_student_list_title">Student List</string>
+    <string name="roll_call_no_students">No students</string>
+    <string name="roll_call_clear_history_title">Clear History</string>
+    <string name="roll_call_clear_history_message">Clear all records for this class?\nThis cannot be undone.</string>
+    <string name="roll_call_confirm_clear">Clear</string>
+    <string name="roll_call_select_class">Select Class</string>
+    <string name="roll_call_no_classes">No classes</string>
+    <string name="roll_call_student_count">%d students</string>
+    <string name="roll_call_current">Current</string>
+    <string name="roll_call_history_record">%1$s Pick: %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_reset_title">Reset to Default</string>
+    <string name="settings_reset_message">Reset to factory defaults?</string>
+    <string name="settings_warning_title">Warning</string>
+    <string name="settings_irreversible_warning">This action cannot be undone.\nContinue?</string>
+    <string name="settings_vibration_control">Vibration</string>
+    <string name="settings_vibration_hint">Vibrate when picking names</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_reset_button">Reset to Default</string>
+
+    <!-- Language -->
+    <string name="settings_language">Language</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_dialog_title">Select Language</string>
+
+    <!-- Common Dialogs -->
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_delete">Delete</string>
+
+    <!-- Errors -->
+    <string name="error_class_name_empty">Class name cannot be empty</string>
+    <string name="error_class_name_exists">Class name already exists</string>
+</resources>
