@@ -1,6 +1,6 @@
 # ClassAttendanceSystem
 Android 课堂点名考勤系统
-开发者：Suzuna
+开发者：SuzunaCodeHime
 
 ## 项目介绍
 基于 Jetpack Compose 开发的本地考勤APP，实现课堂点名、出勤记录存储功能。
